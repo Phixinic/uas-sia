@@ -1,0 +1,908 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="823.331328125pt" height="707.9799999999999pt" viewBox="0 0 823.331328125 707.9799999999999" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="823.331328125" height="707.9799999999999" fill="#FFFFFF"/>
+<rect x="490.91" y="9.00" width="327.43" height="496.38" rx="4" fill="#E3EFFA" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="495.91" y="18.20" font-size="8.4" fill="#333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Siklus SDM: gaji inhouse</tspan></text>
+<rect x="2.00" y="9.00" width="333.29" height="428.06" rx="4" fill="#FDE7E4" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="7.00" y="18.20" font-size="8.4" fill="#333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Siklus konversi</tspan></text>
+<rect x="361.29" y="509.38" width="439.92" height="153.98" rx="4" fill="#ECE4F6" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="366.29" y="518.58" font-size="8.4" fill="#333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Siklus SDM: fee event</tspan></text>
+<rect x="361.29" y="9.00" width="107.62" height="422.70" rx="4" fill="#FFF3C4" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="366.29" y="18.20" font-size="8.4" fill="#333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Pelaporan</tspan></text>
+<rect x="2.00" y="441.06" width="306.57" height="116.28" rx="4" fill="#E6F2E4" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="7.00" y="450.26" font-size="8.4" fill="#333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Pengguna dan sistem</tspan></text>
+<polyline points="463.91,179.39 478.91,179.39 478.91,194.39 463.91,194.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="18.00,260.10 18.00,243.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,389.73 501.91,406.73" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,288.80 372.29,305.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,87.41 372.29,70.41" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="482.28,595.33 482.28,578.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="18.00,159.90 18.00,142.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="238.66,277.63 238.66,260.63" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,240.39 372.29,223.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="119.75,243.30 119.75,226.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,117.57 501.91,100.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,28.00 91.75,28.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,28.00 693.71,28.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="581.23,528.38 565.23,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,528.38 476.28,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="721.71,262.55 721.71,245.55" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="692.85,528.38 678.85,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,165.90 91.75,165.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,172.98 693.71,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="366.29,150.00 355.00,150.00 355.00,65.00 366.29,65.00" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,601.33 476.28,601.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="119.75,147.73 119.75,130.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,25.00 463.91,25.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,25.00 366.29,25.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,123.57 612.53,123.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,267.50 690.00,267.50 690.00,242.64" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,80.00 705.00,80.00 705.00,82.50 693.71,82.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,215.77 91.75,215.77" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,172.98 612.53,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,155.00 705.00,155.00 705.00,152.50 693.71,152.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,97.50 705.00,97.50 705.00,90.00 815.00,90.00 815.00,10.00 687.50,10.00 687.50,22.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,192.50 366.29,192.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,307.50 10.00,307.50 10.00,205.00 102.50,205.00 102.50,197.50 91.75,197.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,160.00 366.29,160.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="463.91,360.00 477.50,360.00 477.50,220.00 463.91,220.00" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="587.50,117.57 587.50,107.50 600.00,107.50 600.00,65.00 612.53,65.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="208.66,392.50 237.50,392.50 237.50,378.82" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,122.50 477.50,122.50 477.50,65.00 463.91,65.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,348.86 501.91,331.86" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,240.00 700.00,240.00 700.00,507.50 485.00,507.50 485.00,130.00 482.50,130.00 482.50,7.50 617.50,7.50 617.50,22.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,95.00 472.50,95.00 472.50,147.50 477.50,147.50 477.50,150.00 463.91,150.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,257.50 705.00,257.50 705.00,247.50 702.50,247.50 702.50,230.00 715.71,230.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,352.50 617.50,352.50 617.50,242.64" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,72.50 350.00,72.50 350.00,170.00 366.29,170.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,282.50 355.00,282.50 355.00,217.50 366.29,217.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="325.00,277.63 325.00,267.50 350.00,267.50 350.00,207.50 366.29,207.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,317.50 5.00,317.50 5.00,67.50 102.50,67.50 102.50,75.00 91.75,75.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,175.00 220.00,175.00 220.00,247.50 208.66,247.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,387.50 100.00,387.50 100.00,242.50 105.00,242.50 105.00,240.00 91.75,240.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,327.50 607.50,327.50 607.50,410.00 593.53,410.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,317.50 612.50,317.50 612.50,420.00 593.53,420.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="85.00,260.10 85.00,250.00 105.00,250.00 105.00,300.00 95.00,300.00 95.00,440.00 222.50,440.00 222.50,257.50 220.00,257.50 220.00,255.00 232.66,255.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,202.50 345.00,202.50 345.00,55.00 366.29,55.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,430.00 627.50,430.00 627.50,242.64" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,72.50 215.00,72.50 215.00,230.00 202.50,230.00 202.50,243.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,440.00 622.50,440.00 622.50,262.50 607.50,262.50 607.50,250.00 600.00,250.00 600.00,195.00 612.53,195.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="202.50,22.00 202.50,12.50 352.50,12.50 352.50,72.50 360.00,72.50 360.00,142.50 352.50,142.50 352.50,180.00 366.29,180.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="192.50,22.00 192.50,7.50 477.50,7.50 477.50,62.50 487.50,62.50 487.50,87.50 467.50,87.50 467.50,130.00 480.00,130.00 480.00,160.00 463.91,160.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,137.50 705.00,137.50 705.00,145.00 817.50,145.00 817.50,5.00 492.50,5.00 492.50,12.50 460.00,12.50 460.00,10.00 457.50,10.00 457.50,22.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,450.00 815.00,450.00 815.00,150.00 717.50,150.00 717.50,147.50 707.50,147.50 707.50,145.00 700.00,145.00 700.00,130.00 705.00,130.00 705.00,127.50 693.71,127.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,220.00 697.50,220.00 697.50,262.50 632.50,262.50 632.50,512.50 457.50,512.50 457.50,435.00 345.00,435.00 345.00,205.00 350.00,205.00 350.00,182.50 340.00,182.50 340.00,167.50 347.50,167.50 347.50,152.50 340.00,152.50 340.00,80.00 347.50,80.00 347.50,45.00 366.29,45.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,410.00 480.00,410.00 480.00,352.50 472.50,352.50 472.50,227.50 480.00,227.50 480.00,197.50 490.00,197.50 490.00,135.00 475.00,135.00 475.00,82.50 457.50,82.50 457.50,70.41" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="637.50,522.38 637.50,502.50 475.00,502.50 475.00,367.50 490.00,367.50 490.00,235.00 457.50,235.00 457.50,223.39" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="697.50,646.19 697.50,665.00 360.00,665.00 360.00,225.00 352.50,225.00 352.50,185.00 217.50,185.00 217.50,170.00 220.00,170.00 220.00,17.50 347.50,17.50 347.50,35.00 366.29,35.00" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="12.00" y="22.00" width="79.75" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="12.35" y="22.35" width="79.05" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="12.00,36.25 91.75,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="51.88" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">supplier</tspan></text>
+<text x="15.20" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_supplier</tspan></text>
+<text x="15.20" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">alamat</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">telepon</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">email</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">npwp</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="12.00" y="71.87" width="79.75" height="71.03" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="12.35" y="72.22" width="79.05" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="12.00,86.12 91.75,86.12" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="51.88" y="82.27" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">kategori_aset</tspan></text>
+<text x="15.20" y="95.12" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_kategori</tspan></text>
+<text x="15.20" y="102.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">akun_aset</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="110.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">akun_akumulasi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="117.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">akun_beban</tspan><tspan font-weight="normal" font-style="normal"> → akun</tspan></text>
+<text x="15.20" y="125.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="132.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">masa_manfaat_bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="140.36" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">persen_residu</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="12.00" y="159.90" width="79.75" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="12.35" y="160.25" width="79.05" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="12.00,174.15 91.75,174.15" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="51.88" y="170.30" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">peralatan</tspan></text>
+<text x="15.20" y="183.15" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_peralatan</tspan></text>
+<text x="15.20" y="190.69" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_kategori</tspan></text>
+<text x="15.20" y="198.23" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">satuan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="12.00" y="209.77" width="79.75" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="12.35" y="210.12" width="79.05" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="12.00,224.02 91.75,224.02" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="51.88" y="220.17" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">perlengkapan</tspan></text>
+<text x="15.20" y="233.02" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_perlengkapan</tspan></text>
+<text x="15.20" y="240.56" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">satuan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="12.00" y="260.10" width="79.75" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="12.35" y="260.45" width="79.05" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="12.00,274.35 91.75,274.35" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="51.88" y="270.50" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">detail_opname</tspan></text>
+<text x="15.20" y="283.35" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_opname</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="15.20" y="290.89" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_perlengkapan</tspan></text>
+<text x="15.20" y="298.43" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">saldo_buku</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">nilai_sisa</tspan></text>
+<rect x="113.75" y="22.00" width="94.91" height="108.73" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="114.10" y="22.35" width="94.21" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="113.75,36.25 208.66,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="161.21" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">pembelian</tspan></text>
+<text x="116.95" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_pembelian</tspan></text>
+<text x="116.95" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">dibalik_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="116.95" y="75.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_supplier</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="82.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jurnal_pembalik</tspan></text>
+<text x="116.95" y="90.49" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">jenis</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">cara_bayar</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="98.03" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">sumber_investasi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="105.57" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jatuh_tempo</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="113.11" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">total</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="120.65" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_balik</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="128.19" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="113.75" y="147.73" width="94.91" height="78.57" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="114.10" y="148.08" width="94.21" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="113.75,161.98 208.66,161.98" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="161.21" y="158.13" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">detail_pembelian</tspan></text>
+<text x="116.95" y="170.98" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_pembelian</tspan></text>
+<text x="116.95" y="178.52" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_urut</tspan></text>
+<text x="116.95" y="186.06" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_peralatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="193.60" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_perlengkapan</tspan></text>
+<text x="116.95" y="201.14" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">qty</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">harga</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">residu</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="208.68" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">garansi_bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="216.22" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">masa_manfaat_bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="223.76" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">dasar_n</tspan></text>
+<rect x="113.75" y="243.30" width="94.91" height="131.35" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="114.10" y="243.65" width="94.21" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="113.75,257.55 208.66,257.55" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="161.21" y="253.70" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">aset</tspan></text>
+<text x="116.95" y="266.55" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_aset</tspan></text>
+<text x="116.95" y="274.09" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">akun_aset</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="281.63" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">akun_akumulasi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="289.17" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">akun_beban</tspan><tspan font-weight="normal" font-style="normal"> → akun</tspan></text>
+<text x="116.95" y="296.71" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_pembelian</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">no_urut</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="304.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_peralatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_kategori</tspan></text>
+<text x="116.95" y="311.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tgl_perolehan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="319.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">bulan_mulai</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="326.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">nilai_perolehan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">residu</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="334.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">garansi_bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="341.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">garansi_sampai</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="349.49" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">masa_manfaat_bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="357.03" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">dasar_n</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">n</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">d</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">terakhir</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="364.57" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">pengaman</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="372.11" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">tanggal_lepas</tspan></text>
+<rect x="113.75" y="383.65" width="94.91" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="114.10" y="384.00" width="94.21" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="113.75,397.90 208.66,397.90" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="161.21" y="394.05" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">detail_revisi_opname</tspan></text>
+<text x="116.95" y="406.90" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_revisi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="414.44" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_perlengkapan</tspan></text>
+<text x="116.95" y="421.98" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">saldo_buku</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">nilai_sisa_lama</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="116.95" y="429.52" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">nilai_sisa</tspan></text>
+<rect x="232.66" y="22.00" width="97.62" height="55.95" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="233.01" y="22.35" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="232.66,36.25 330.29,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="281.47" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">jadwal_penyusutan</tspan></text>
+<text x="235.86" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_aset</tspan></text>
+<text x="235.86" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode_ke</tspan></text>
+<text x="235.86" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="235.86" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">beban</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">akumulasi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="75.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">nilai_buku</tspan></text>
+<rect x="232.66" y="86.95" width="97.62" height="93.65" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="233.01" y="87.30" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="232.66,101.20 330.29,101.20" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="281.47" y="97.35" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">pelepasan</tspan></text>
+<text x="235.86" y="110.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_pelepasan</tspan></text>
+<text x="235.86" y="117.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="125.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="235.86" y="132.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_aset</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="235.86" y="140.36" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">alasan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">harga_jual</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="147.90" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">nilai_perolehan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="155.44" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">akumulasi</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">nilai_buku</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="162.98" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">laba_rugi</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="170.52" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="178.06" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="232.66" y="189.60" width="97.62" height="71.03" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="233.01" y="189.95" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="232.66,203.85 330.29,203.85" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="281.47" y="200.00" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">opname</tspan></text>
+<text x="235.86" y="212.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_opname</tspan></text>
+<text x="235.86" y="220.39" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="227.93" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="235.86" y="235.47" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="235.86" y="243.01" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">total_beban</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="250.55" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="258.09" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="232.66" y="277.63" width="97.62" height="101.19" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="233.01" y="277.98" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="232.66,291.88 330.29,291.88" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="281.47" y="288.03" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">revisi_opname</tspan></text>
+<text x="235.86" y="300.88" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_revisi</tspan></text>
+<text x="235.86" y="308.42" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">diajukan_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="315.96" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">diputuskan_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="235.86" y="323.50" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_opname</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="331.04" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jurnal_pembalik</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="338.58" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jurnal_baru</tspan></text>
+<text x="235.86" y="346.12" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">ke</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">total_beban_lama</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="353.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">total_beban</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">alasan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="361.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="368.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jurnal_lama</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="235.86" y="376.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">diputuskan_pada</tspan></text>
+<rect x="366.29" y="22.00" width="97.62" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="22.35" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,36.25 463.91,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">periode</tspan></text>
+<text x="369.49" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan></text>
+<text x="369.49" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dikunci_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="369.49" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">bulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tahun</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">dikunci_pada</tspan></text>
+<rect x="366.29" y="87.41" width="97.62" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="87.76" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,101.66 463.91,101.66" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="97.81" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">riwayat_periode</tspan></text>
+<text x="369.49" y="110.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id</tspan></text>
+<text x="369.49" y="118.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="369.49" y="125.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan></text>
+<text x="369.49" y="133.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">aksi</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">waktu</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">alasan</tspan></text>
+<rect x="366.29" y="144.82" width="97.62" height="78.57" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="145.17" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,159.07 463.91,159.07" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="155.22" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">jurnal</tspan></text>
+<text x="369.49" y="168.07" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_jurnal</tspan></text>
+<text x="369.49" y="175.61" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="183.15" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="369.49" y="190.69" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">pembalik_dari</tspan></text>
+<text x="369.49" y="198.23" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jenis</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="205.77" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="213.31" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">sumber_tipe</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">sumber_id</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="220.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="366.29" y="240.39" width="97.62" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="240.74" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,254.64 463.91,254.64" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="250.79" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">detail_jurnal</tspan></text>
+<text x="369.49" y="263.64" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_jurnal</tspan></text>
+<text x="369.49" y="271.18" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_urut</tspan></text>
+<text x="369.49" y="278.72" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">kode_akun</tspan></text>
+<text x="369.49" y="286.26" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">debit</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">kredit</tspan></text>
+<rect x="366.29" y="305.80" width="97.62" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="306.15" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,320.05 463.91,320.05" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="316.20" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">akun</tspan></text>
+<text x="369.49" y="329.05" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">kode_akun</tspan></text>
+<text x="369.49" y="336.59" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tipe</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">saldo_normal</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="344.13" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="366.29" y="355.67" width="97.62" height="71.03" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="356.02" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,369.92 463.91,369.92" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="415.10" y="366.07" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">investasi_kas</tspan></text>
+<text x="369.49" y="378.92" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_investasi</tspan></text>
+<text x="369.49" y="386.46" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="394.00" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">diputuskan_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="369.49" y="401.54" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="369.49" y="409.08" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">jumlah</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="416.62" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="424.16" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">diputuskan_pada</tspan></text>
+<rect x="495.91" y="22.00" width="97.62" height="78.57" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="496.26" y="22.35" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="495.91,36.25 593.53,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="544.72" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">penggajian</tspan></text>
+<text x="499.11" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_penggajian</tspan></text>
+<text x="499.11" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="499.11" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="499.11" y="75.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">jumlah_slip</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">total_bruto</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="82.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">total_pph</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">total_thp</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="90.49" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="98.03" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="495.91" y="117.57" width="97.62" height="214.29" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="496.26" y="117.92" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="495.91,131.82 593.53,131.82" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="544.72" y="127.97" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">slip_gaji</tspan></text>
+<text x="499.11" y="140.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_slip</tspan></text>
+<text x="499.11" y="148.36" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">akun_beban</tspan><tspan font-weight="normal" font-style="normal"> → akun</tspan></text>
+<text x="499.11" y="155.90" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="163.44" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">disetujui_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="499.11" y="170.98" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="178.52" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_golongan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="186.06" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">no_penggajian</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="193.60" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_setting</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="201.14" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_versi_gaji_pokok</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="208.68" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_versi_jabatan</tspan></text>
+<text x="499.11" y="216.22" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">status_ptkp</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">hari_kerja</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="223.76" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">jumlah_presensi</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">hadir</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="231.30" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">izin</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">sakit</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">cuti</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">alpa</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="238.84" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">jam_kerja</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="246.38" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">terlambat_menit</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="253.92" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">gaji_pokok</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">tunj_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="261.46" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">tunj_keluarga</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">tunj_lain</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="269.00" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">potongan_absen</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="276.54" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">gaji_tetap</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">upah_event</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="284.08" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">bonus</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">potongan_lain</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="291.62" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">bruto</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">bruto_setahun</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="299.16" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">biaya_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="306.70" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">neto_setahun</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">ptkp</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">pkp</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="314.24" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">pph_setahun</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">pph21</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">thp</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="321.78" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="329.32" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">disetujui_pada</tspan></text>
+<rect x="495.91" y="348.86" width="97.62" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="496.26" y="349.21" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="495.91,363.11 593.53,363.11" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="544.72" y="359.26" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">slip_tunjangan</tspan></text>
+<text x="499.11" y="372.11" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_slip</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_tunjangan</tspan></text>
+<text x="499.11" y="379.65" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_versi</tspan></text>
+<text x="499.11" y="387.19" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">nominal</tspan></text>
+<rect x="495.91" y="406.73" width="97.62" height="93.65" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="496.26" y="407.08" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="495.91,420.98 593.53,420.98" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="544.72" y="417.13" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">versi_nominal</tspan></text>
+<text x="499.11" y="429.98" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_versi</tspan></text>
+<text x="499.11" y="437.52" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">diajukan_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="445.06" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">diputuskan_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="499.11" y="452.60" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_golongan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="460.14" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_tunjangan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="467.68" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">berlaku_mulai</tspan></text>
+<text x="499.11" y="475.22" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">jenis</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">nominal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">tunj_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="482.76" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">tunj_keluarga</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">alasan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="490.30" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="499.11" y="497.84" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">diputuskan_pada</tspan></text>
+<rect x="612.53" y="22.00" width="81.18" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="612.88" y="22.35" width="80.48" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="612.53,36.25 693.71,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="653.12" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">karyawan</tspan></text>
+<text x="615.73" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan></text>
+<text x="615.73" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status_ptkp</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">bank</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">no_rek</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jenis</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="612.53" y="79.41" width="81.18" height="78.57" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="612.88" y="79.76" width="80.48" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="612.53,93.66 693.71,93.66" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="653.12" y="89.81" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">jabatan</tspan></text>
+<text x="615.73" y="102.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan></text>
+<text x="615.73" y="110.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">akun_beban</tspan><tspan font-weight="normal" font-style="normal"> → akun</tspan></text>
+<text x="615.73" y="117.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">kelompok</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="125.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">peran_event</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="132.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">satuan_tarif</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="140.36" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jam_masuk</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="147.90" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jam_keluar</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">hari_kerja</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="615.73" y="155.44" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="612.53" y="166.98" width="81.18" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="612.88" y="167.33" width="80.48" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="612.53,181.23 693.71,181.23" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="653.12" y="177.38" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">golongan</tspan></text>
+<text x="615.73" y="190.23" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_golongan</tspan></text>
+<text x="615.73" y="197.77" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="612.53" y="209.31" width="81.18" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="612.88" y="209.66" width="80.48" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="612.53,223.56 693.71,223.56" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="653.12" y="219.71" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">tunjangan</tspan></text>
+<text x="615.73" y="232.56" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_tunjangan</tspan></text>
+<text x="615.73" y="240.10" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="715.71" y="22.00" width="97.62" height="63.49" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="716.06" y="22.35" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="715.71,36.25 813.33,36.25" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="764.52" y="32.40" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">presensi</tspan></text>
+<text x="718.91" y="45.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_presensi</tspan></text>
+<text x="718.91" y="52.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="718.91" y="60.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan></text>
+<text x="718.91" y="67.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">absensi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="75.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jam_masuk</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jam_keluar</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="82.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">terlambat</tspan></text>
+<rect x="715.71" y="94.49" width="97.62" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="716.06" y="94.84" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="715.71,108.74 813.33,108.74" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="764.52" y="104.89" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">penyesuaian_gaji</tspan></text>
+<text x="718.91" y="117.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_penyesuaian</tspan></text>
+<text x="718.91" y="125.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="718.91" y="132.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">periode</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan></text>
+<text x="718.91" y="140.36" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">jenis</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">nominal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan></text>
+<rect x="715.71" y="151.90" width="97.62" height="93.65" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="716.06" y="152.25" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="715.71,166.15 813.33,166.15" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="764.52" y="162.30" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">setting_gaji</tspan></text>
+<text x="718.91" y="175.15" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_setting</tspan></text>
+<text x="718.91" y="182.69" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">diajukan_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="190.23" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">diputuskan_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="718.91" y="197.77" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="205.31" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">id_golongan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="212.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">berlaku_mulai</tspan></text>
+<text x="718.91" y="220.39" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">aktif</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jenis_perubahan</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="227.93" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">alasan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="235.47" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="243.01" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">diputuskan_pada</tspan></text>
+<rect x="715.71" y="262.55" width="97.62" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="716.06" y="262.90" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="715.71,276.80 813.33,276.80" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="764.52" y="272.95" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">setting_tunjangan</tspan></text>
+<text x="718.91" y="285.80" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK/FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_setting</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="718.91" y="293.34" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">id_tunjangan</tspan></text>
+<rect x="366.29" y="522.38" width="96.00" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="522.73" width="95.30" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,536.63 462.28,536.63" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="414.28" y="532.78" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">penugasan_event</tspan></text>
+<text x="369.49" y="545.63" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_penugasan</tspan></text>
+<text x="369.49" y="553.17" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal"> → karyawan</tspan></text>
+<text x="369.49" y="560.71" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan><tspan font-weight="normal" font-style="normal"> → jabatan</tspan></text>
+<text x="369.49" y="568.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_event</tspan></text>
+<rect x="366.29" y="579.79" width="96.00" height="78.57" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="366.64" y="580.14" width="95.30" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="366.29,594.04 462.28,594.04" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="414.28" y="590.19" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">kehadiran_event</tspan></text>
+<text x="369.49" y="603.04" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_kehadiran</tspan></text>
+<text x="369.49" y="610.58" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal"> → karyawan</tspan></text>
+<text x="369.49" y="618.12" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dinilai_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="625.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="369.49" y="633.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_sesi</tspan></text>
+<text x="369.49" y="640.74" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">jam_masuk</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jam_pulang</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="648.28" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">catatan_progres</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">penilaian</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="369.49" y="655.82" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">menit_diakui</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">catatan_nilai</tspan></text>
+<rect x="476.28" y="522.38" width="88.94" height="55.95" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="476.63" y="522.73" width="88.24" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="476.28,536.63 565.23,536.63" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="520.75" y="532.78" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">event</tspan></text>
+<text x="479.48" y="545.63" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_event</tspan></text>
+<text x="479.48" y="553.17" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">dibuat_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="479.48" y="560.71" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">klien</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tanggal_mulai</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="479.48" y="568.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">tanggal_selesai</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="479.48" y="575.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan></text>
+<rect x="476.28" y="595.33" width="88.94" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="476.63" y="595.68" width="88.24" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="476.28,609.58 565.23,609.58" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="520.75" y="605.73" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">sesi_event</tspan></text>
+<text x="479.48" y="618.58" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_sesi</tspan></text>
+<text x="479.48" y="626.12" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_event</tspan></text>
+<text x="479.48" y="633.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">tanggal</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jam_mulai</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="479.48" y="641.20" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">jam_selesai</tspan></text>
+<rect x="581.23" y="522.38" width="97.62" height="86.11" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="581.58" y="522.73" width="96.92" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="581.23,536.63 678.85,536.63" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="630.04" y="532.78" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">laporan_fee</tspan></text>
+<text x="584.43" y="545.63" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_laporan</tspan></text>
+<text x="584.43" y="553.17" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">diajukan_oleh</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="584.43" y="560.71" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">diputuskan_oleh</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="584.43" y="568.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_event</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">jurnal_no</tspan></text>
+<text x="584.43" y="575.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">catatan_kapten</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="584.43" y="583.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">total_usulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">total_fee</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="584.43" y="590.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">total_pph</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">total_dibayar</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="584.43" y="598.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">alasan_tolak</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="584.43" y="605.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">diputuskan_pada</tspan></text>
+<rect x="692.85" y="522.38" width="103.36" height="123.81" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="693.20" y="522.73" width="102.66" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="692.85,536.63 796.21,536.63" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="744.53" y="532.78" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">slip_fee</tspan></text>
+<text x="696.05" y="545.63" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_slip_fee</tspan></text>
+<text x="696.05" y="553.17" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_event</tspan><tspan font-weight="normal" font-style="normal"> → event</tspan></text>
+<text x="696.05" y="560.71" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal"> → karyawan</tspan></text>
+<text x="696.05" y="568.25" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_jabatan</tspan><tspan font-weight="normal" font-style="normal"> → jabatan</tspan></text>
+<text x="696.05" y="575.79" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">akun_beban</tspan><tspan font-weight="normal" font-style="normal"> → akun</tspan></text>
+<text x="696.05" y="583.33" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_versi_tarif</tspan><tspan font-weight="normal" font-style="normal"> → versi_nominal</tspan></text>
+<text x="696.05" y="590.87" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">no_laporan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">periode_gaji</tspan></text>
+<text x="696.05" y="598.41" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">peran_event</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">satuan_tarif</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="605.95" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">tarif</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">jumlah_sesi</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="613.49" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">menit_tercatat</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="621.03" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">menit_diakui</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">jumlah_hari</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="628.57" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">fee_usulan</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">fee_akhir</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="636.11" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">alasan_ubah</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">dpp</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="italic">pph21</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="696.05" y="643.65" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="italic">dibayar</tspan></text>
+<rect x="7.00" y="454.06" width="90.72" height="55.95" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="7.35" y="454.41" width="90.02" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="7.00,468.31 97.72,468.31" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="52.36" y="464.46" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">pengguna</tspan></text>
+<text x="10.20" y="477.31" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id</tspan></text>
+<text x="10.20" y="484.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id_karyawan</tspan><tspan font-weight="normal" font-style="normal"> → karyawan</tspan></text>
+<text x="10.20" y="492.39" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama_pengguna</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="10.20" y="499.93" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">kata_sandi_hash</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">peran</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="10.20" y="507.47" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="bold" font-style="normal">aktif</tspan></text>
+<rect x="107.72" y="454.06" width="92.92" height="40.87" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="108.07" y="454.41" width="92.22" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="107.72,468.31 200.65,468.31" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="154.18" y="464.46" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">sesi</tspan></text>
+<text x="110.92" y="477.31" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id</tspan></text>
+<text x="110.92" y="484.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">pengguna_id</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="110.92" y="492.39" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">token_hash</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">kedaluwarsa</tspan></text>
+<rect x="210.65" y="454.06" width="92.92" height="48.41" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="211.00" y="454.41" width="92.22" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="210.65,468.31 303.57,468.31" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="257.11" y="464.46" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">log_aktivitas</tspan></text>
+<text x="213.85" y="477.31" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id</tspan></text>
+<text x="213.85" y="484.85" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">pengguna_id</tspan><tspan font-weight="normal" font-style="normal"> → pengguna</tspan></text>
+<text x="213.85" y="492.39" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">waktu</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">aksi</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">entitas</tspan><tspan font-weight="normal" font-style="normal">, </tspan></text>
+<text x="213.85" y="499.93" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">    </tspan><tspan font-weight="normal" font-style="normal">entitas_id</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan></text>
+<rect x="7.00" y="519.01" width="58.80" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="7.35" y="519.36" width="58.10" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="7.00,533.26 65.80,533.26" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="36.40" y="529.41" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">profil_usaha</tspan></text>
+<text x="10.20" y="542.26" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">id</tspan></text>
+<text x="10.20" y="549.80" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nama</tspan><tspan font-weight="normal" font-style="normal">, </tspan><tspan font-weight="normal" font-style="normal">keterangan</tspan></text>
+<rect x="75.80" y="519.01" width="46.68" height="33.33" rx="2" fill="#FFFFFF" stroke="#555" stroke-width="0.7"/>
+<rect x="76.15" y="519.36" width="45.98" height="13.90" rx="0" fill="#ECECEC" stroke="none" stroke-width="0.6"/>
+<polyline points="75.80,533.26 122.48,533.26" fill="none" stroke="#555" stroke-width="0.6" stroke-linejoin="round"/>
+<text x="99.14" y="529.41" font-size="7.4" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">penghitung</tspan></text>
+<text x="79.00" y="542.26" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="normal" font-style="normal">kunci</tspan></text>
+<text x="79.00" y="549.80" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nilai</tspan></text>
+<polyline points="466.51,176.59 466.51,182.19" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="179.39" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="466.51,191.59 466.51,197.19" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="194.39" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<text x="447.41" y="142.39" font-size="6.5" fill="#6B5B00" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="italic">pembalik_dari</tspan></text>
+<polyline points="14.80,260.10 18.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="18.00,260.10 18.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="21.20,260.10 18.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="18.00" cy="252.90" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="20.80,245.70 15.20,245.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="20.80,248.10 15.20,248.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="505.11,389.73 501.91,394.73" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,389.73 501.91,394.73" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="498.71,389.73 501.91,394.73" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="501.91" cy="396.93" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="499.11,404.13 504.71,404.13" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="501.91" cy="400.43" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="375.49,288.80 372.29,293.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,288.80 372.29,293.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="369.09,288.80 372.29,293.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="372.29" cy="296.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="369.49,303.20 375.09,303.20" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="369.49,300.80 375.09,300.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="369.09,87.41 372.29,82.41" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,87.41 372.29,82.41" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="375.49,87.41 372.29,82.41" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="372.29" cy="80.21" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="375.09,73.01 369.49,73.01" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="375.09,75.41 369.49,75.41" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="479.08,595.33 482.28,590.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="482.28,595.33 482.28,590.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="485.48,595.33 482.28,590.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="482.28" cy="588.13" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="485.08,580.93 479.48,580.93" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="485.08,583.33 479.48,583.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="14.80,159.90 18.00,154.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="18.00,159.90 18.00,154.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="21.20,159.90 18.00,154.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="18.00" cy="152.70" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="20.80,145.50 15.20,145.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="20.80,147.90 15.20,147.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="235.46,277.63 238.66,272.63" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="238.66,277.63 238.66,272.63" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="241.86,277.63 238.66,272.63" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="238.66" cy="270.43" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="241.46,263.23 235.86,263.23" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="241.46,265.63 235.86,265.63" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="369.09,240.39 372.29,235.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="372.29,240.39 372.29,235.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="375.49,240.39 372.29,235.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="369.49,233.39 375.09,233.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="375.09,225.99 369.49,225.99" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="375.09,228.39 369.49,228.39" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="116.55,243.30 119.75,238.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="119.75,243.30 119.75,238.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="122.95,243.30 119.75,238.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="119.75" cy="236.10" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="122.55,228.90 116.95,228.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="122.55,231.30 116.95,231.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="498.71,117.57 501.91,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,117.57 501.91,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="505.11,117.57 501.91,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="501.91" cy="110.37" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="504.71,103.17 499.11,103.17" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="501.91" cy="106.87" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="113.75,31.20 108.75,28.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,28.00 108.75,28.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,24.80 108.75,28.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="28.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,25.20 94.35,30.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="98.05" cy="28.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="715.71,31.20 710.71,28.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,28.00 710.71,28.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,24.80 710.71,28.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="28.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="696.31,25.20 696.31,30.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="698.71,25.20 698.71,30.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="581.23,531.58 576.23,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="581.23,528.38 576.23,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="581.23,525.18 576.23,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="574.03" cy="528.38" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="567.83,525.58 567.83,531.18" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="570.23,525.58 570.23,531.18" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,525.18 467.28,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,528.38 467.28,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,531.58 467.28,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="469.48" cy="528.38" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="473.68,531.18 473.68,525.58" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="471.28,531.18 471.28,525.58" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="718.51,262.55 721.71,257.55" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="721.71,262.55 721.71,257.55" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="724.91,262.55 721.71,257.55" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="721.71" cy="255.35" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="724.51,248.15 718.91,248.15" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="724.51,250.55 718.91,250.55" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="692.85,531.58 687.85,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="692.85,528.38 687.85,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="692.85,525.18 687.85,528.38" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="685.65" cy="528.38" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="681.45,525.58 681.45,531.18" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="683.85,525.58 683.85,531.18" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,169.10 108.75,165.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,165.90 108.75,165.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,162.70 108.75,165.90" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="165.90" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,163.10 94.35,168.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="98.05" cy="165.90" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="715.71,176.18 710.71,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,172.98 710.71,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,169.78 710.71,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="172.98" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="696.31,170.18 696.31,175.78" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="698.71,170.18 698.71,175.78" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="366.29,153.20 361.29,150.00" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="366.29,150.00 361.29,150.00" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="366.29,146.80 361.29,150.00" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.09" cy="150.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="363.69,67.80 363.69,62.20" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="361.29,67.80 361.29,62.20" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,598.13 467.28,601.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,601.33 467.28,601.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="462.28,604.53 467.28,601.33" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="469.48" cy="601.33" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="473.68,604.13 473.68,598.53" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="471.28,604.13 471.28,598.53" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="116.55,147.73 119.75,142.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="119.75,147.73 119.75,142.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="122.95,147.73 119.75,142.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="116.95,140.73 122.55,140.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="122.55,133.33 116.95,133.33" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="122.55,135.73 116.95,135.73" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,28.20 490.91,25.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,25.00 490.91,25.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,21.80 490.91,25.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="488.71" cy="25.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="466.51,22.20 466.51,27.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="468.91,22.20 468.91,27.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,21.80 335.29,25.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,25.00 335.29,25.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,28.20 335.29,25.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="337.49" cy="25.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,27.80 363.69,22.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="361.29,27.80 361.29,22.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,120.37 598.53,123.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,123.57 598.53,123.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,126.77 598.53,123.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="123.57" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="609.93,126.37 609.93,120.77" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="607.53,126.37 607.53,120.77" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,270.70 710.71,267.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,267.50 710.71,267.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,264.30 710.71,267.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="267.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="692.80,245.24 687.20,245.24" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="692.80,247.64 687.20,247.64" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,83.20 710.71,80.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,80.00 710.71,80.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,76.80 710.71,80.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="80.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="696.31,79.70 696.31,85.30" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="698.71,79.70 698.71,85.30" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,218.97 108.75,215.77" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,215.77 108.75,215.77" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,212.57 108.75,215.77" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="215.77" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,212.97 94.35,218.57" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="98.05" cy="215.77" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="593.53,169.78 598.53,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,172.98 598.53,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,176.18 598.53,172.98" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="172.98" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="609.93,175.78 609.93,170.18" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="607.53,175.78 607.53,170.18" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,158.20 710.71,155.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,155.00 710.71,155.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,151.80 710.71,155.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="155.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="696.31,149.70 696.31,155.30" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="698.71,149.70 698.71,155.30" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,100.70 710.71,97.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,97.50 710.71,97.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,94.30 710.71,97.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="97.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="684.70,19.40 690.30,19.40" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="684.70,17.00 690.30,17.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="332.89,189.70 332.89,195.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="336.59" cy="192.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,195.30 363.69,189.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="192.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="113.75,310.70 108.75,307.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,307.50 108.75,307.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,304.30 108.75,307.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="307.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,194.70 94.35,200.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="96.75,194.70 96.75,200.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="332.89,157.20 332.89,162.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="336.59" cy="160.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,162.80 363.69,157.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="160.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="466.51,357.20 466.51,362.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="360.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="466.51,217.20 466.51,222.80" fill="none" stroke="#6B5B00" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="220.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#6B5B00" stroke-width="0.7"/>
+<polyline points="584.30,117.57 587.50,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="587.50,117.57 587.50,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="590.70,117.57 587.50,112.57" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="587.50" cy="110.37" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="609.93,67.80 609.93,62.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="607.53,67.80 607.53,62.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="208.66,389.30 213.66,392.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="208.66,392.50 213.66,392.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="208.66,395.70 213.66,392.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="215.66,389.70 215.66,395.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="240.30,381.42 234.70,381.42" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="240.30,383.82 234.70,383.82" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,125.70 490.91,122.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,122.50 490.91,122.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,119.30 490.91,122.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="488.71" cy="122.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="466.51,62.20 466.51,67.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="468.91,62.20 468.91,67.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="498.71,348.86 501.91,343.86" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="501.91,348.86 501.91,343.86" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="505.11,348.86 501.91,343.86" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="501.91" cy="341.66" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="504.71,334.46 499.11,334.46" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="504.71,336.86 499.11,336.86" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,243.20 710.71,240.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,240.00 710.71,240.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,236.80 710.71,240.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="240.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="614.70,19.40 620.30,19.40" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="614.70,17.00 620.30,17.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="493.31,97.80 493.31,92.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="489.61" cy="95.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="466.51,147.20 466.51,152.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="150.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="593.53,254.30 598.53,257.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,257.50 598.53,257.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,260.70 598.53,257.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="257.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="713.11,232.80 713.11,227.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="709.41" cy="230.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="593.53,349.30 598.53,352.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,352.50 598.53,352.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,355.70 598.53,352.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="352.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="620.30,245.24 614.70,245.24" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="620.30,247.64 614.70,247.64" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,69.30 335.29,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,72.50 335.29,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="330.29,75.70 335.29,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="337.49" cy="72.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,172.80 363.69,167.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="170.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="332.89,279.70 332.89,285.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="336.59" cy="282.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,220.30 363.69,214.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="217.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<rect x="347.90" y="226.24" width="7.70" height="47.53" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="353.80" y="272.76" font-size="6.5" fill="#9C2F25" text-anchor="start" xml:space="preserve" transform="rotate(-90 353.80 272.76)"><tspan font-weight="normal" font-style="italic">jurnal_pembalik</tspan></text>
+<polyline points="322.20,275.03 327.80,275.03" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="325.00" cy="271.33" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,210.30 363.69,204.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="207.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<text x="344.25" y="264.76" font-size="6.5" fill="#9C2F25" text-anchor="start" xml:space="preserve" transform="rotate(-90 344.25 264.76)"><tspan font-weight="normal" font-style="italic">jurnal_baru</tspan></text>
+<polyline points="113.75,320.70 108.75,317.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,317.50 108.75,317.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,314.30 108.75,317.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="317.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,72.20 94.35,77.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="96.75,72.20 96.75,77.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,178.20 227.66,175.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,175.00 227.66,175.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,171.80 227.66,175.00" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="225.46" cy="175.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="211.26,244.70 211.26,250.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="213.66,244.70 213.66,250.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,390.70 108.75,387.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,387.50 108.75,387.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="113.75,384.30 108.75,387.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="106.55" cy="387.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="94.35,237.20 94.35,242.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="96.75,237.20 96.75,242.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,324.30 598.53,327.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,327.50 598.53,327.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,330.70 598.53,327.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="327.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="596.13,407.20 596.13,412.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="599.83" cy="410.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<rect x="600.40" y="339.20" width="7.70" height="59.09" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="606.30" y="397.30" font-size="6.5" fill="#1B5E94" text-anchor="start" xml:space="preserve" transform="rotate(-90 606.30 397.30)"><tspan font-weight="normal" font-style="italic">id_versi_gaji_pokok</tspan></text>
+<polyline points="593.53,314.30 598.53,317.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,317.50 598.53,317.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,320.70 598.53,317.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="317.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="596.13,417.20 596.13,422.80" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="599.83" cy="420.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<rect x="611.90" y="344.08" width="7.70" height="49.34" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="618.70" y="392.42" font-size="6.5" fill="#1B5E94" text-anchor="start" xml:space="preserve" transform="rotate(-90 618.70 392.42)"><tspan font-weight="normal" font-style="italic">id_versi_jabatan</tspan></text>
+<polyline points="81.80,260.10 85.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="85.00,260.10 85.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="88.20,260.10 85.00,255.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="82.20,253.10 87.80,253.10" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="230.06,257.80 230.06,252.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="227.66,257.80 227.66,252.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="332.89,199.70 332.89,205.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="336.59" cy="202.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,57.80 363.69,52.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="361.29,57.80 361.29,52.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,426.80 598.53,430.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,430.00 598.53,430.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,433.20 598.53,430.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="430.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="630.30,245.24 624.70,245.24" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="627.50" cy="248.94" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="232.66,75.70 227.66,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,72.50 227.66,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="232.66,69.30 227.66,72.50" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="225.46" cy="72.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="199.70,240.70 205.30,240.70" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="199.70,238.30 205.30,238.30" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,436.80 598.53,440.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,440.00 598.53,440.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,443.20 598.53,440.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="440.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="609.93,197.80 609.93,192.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="606.23" cy="195.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="199.70,19.40 205.30,19.40" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="202.50" cy="15.70" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="363.69,182.80 363.69,177.20" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="180.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<rect x="263.13" y="5.40" width="28.74" height="7.70" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="277.50" y="11.30" font-size="6.5" fill="#9C2F25" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="italic">jurnal_no</tspan></text>
+<polyline points="189.70,19.40 195.30,19.40" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="192.50" cy="15.70" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<polyline points="466.51,157.20 466.51,162.80" fill="none" stroke="#9C2F25" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="470.21" cy="160.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#9C2F25" stroke-width="0.7"/>
+<rect x="311.24" y="0.40" width="47.53" height="7.70" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.6"/>
+<text x="335.00" y="6.30" font-size="6.5" fill="#9C2F25" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="italic">jurnal_pembalik</tspan></text>
+<polyline points="715.71,140.70 710.71,137.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,137.50 710.71,137.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,134.30 710.71,137.50" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="137.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="454.70,19.40 460.30,19.40" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="454.70,17.00 460.30,17.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,446.80 598.53,450.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,450.00 598.53,450.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="593.53,453.20 598.53,450.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="600.73" cy="450.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="696.31,124.70 696.31,130.30" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="700.01" cy="127.50" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="715.71,223.20 710.71,220.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,220.00 710.71,220.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="715.71,216.80 710.71,220.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="708.51" cy="220.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="363.69,47.80 363.69,42.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="361.29,47.80 361.29,42.20" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,413.20 490.91,410.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,410.00 490.91,410.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="495.91,406.80 490.91,410.00" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="488.71" cy="410.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#1B5E94" stroke-width="0.7"/>
+<polyline points="460.30,73.01 454.70,73.01" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="460.30,75.41 454.70,75.41" fill="none" stroke="#1B5E94" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="634.70,519.78 640.30,519.78" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="637.50" cy="516.08" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="460.30,225.99 454.70,225.99" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="457.50" cy="229.69" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="700.70,646.19 697.50,651.19" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="697.50,646.19 697.50,651.19" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="694.30,646.19 697.50,651.19" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="697.50" cy="653.39" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<polyline points="363.69,37.80 363.69,32.20" fill="none" stroke="#5B3F8C" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="359.99" cy="35.00" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#5B3F8C" stroke-width="0.7"/>
+<rect x="7.00" y="668.36" width="809.00" height="34.62" rx="3" fill="#FFFFFF" stroke="#9a9a9a" stroke-width="0.6"/>
+<text x="12.00" y="680.86" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Keterangan.</tspan><tspan font-weight="normal" font-style="normal">  </tspan><tspan font-weight="bold" font-style="normal">PK</tspan><tspan font-weight="normal" font-style="normal"> kunci utama, </tspan><tspan font-weight="bold" font-style="normal">FK</tspan><tspan font-weight="normal" font-style="normal"> kunci tamu. Garis menghubungkan FK ke tabel induknya. FK ke </tspan><tspan font-weight="bold" font-style="normal">pengguna</tspan><tspan font-weight="normal" font-style="normal"> dan </tspan><tspan font-weight="bold" font-style="normal">akun</tspan><tspan font-weight="normal" font-style="normal">, juga sebagian FK</tspan></text>
+<text x="12.00" y="688.40" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">fee event, hanya ditulis di kolom (→ nama tabel) tanpa garis. Garis relasi fee event lengkap ada di gambar per modul. </tspan><tspan font-weight="bold" font-style="normal">status</tspan><tspan font-weight="normal" font-style="normal"> tebal: status persetujuan dan aktif.</tspan></text>
+<text x="12.00" y="695.94" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="italic">miring</tspan><tspan font-weight="normal" font-style="normal">: atribut perhitungan (penyusutan, gaji, fee). Kolom stempel waktu audit (dibuat_pada, diubah_pada, diajukan_pada, dst.) tidak digambar.</tspan></text>
+<polyline points="614.87,677.36 630.87,677.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="628.27,680.16 628.27,674.56" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="625.87,680.16 625.87,674.56" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="635.87" y="679.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">tepat satu (1)</tspan></text>
+<polyline points="713.43,677.36 729.43,677.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="726.83,680.16 726.83,674.56" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="723.13" cy="677.36" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#444" stroke-width="0.7"/>
+<text x="734.43" y="679.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nol atau satu (0..1)</tspan></text>
+<polyline points="614.87,688.36 630.87,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="630.87,691.56 625.87,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="630.87,688.36 625.87,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="630.87,685.16 625.87,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<ellipse cx="623.67" cy="688.36" rx="1.80" ry="1.80" fill="#FFFFFF" stroke="#444" stroke-width="0.7"/>
+<text x="635.87" y="690.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">nol atau banyak (0..N)</tspan></text>
+<polyline points="713.43,688.36 729.43,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="729.43,691.56 724.43,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="729.43,688.36 724.43,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="729.43,685.16 724.43,688.36" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="722.43,691.16 722.43,685.56" fill="none" stroke="#444" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="734.43" y="690.66" font-size="6.5" fill="#111" text-anchor="start" xml:space="preserve"><tspan font-weight="normal" font-style="normal">satu atau banyak (1..N)</tspan></text>
+</svg>

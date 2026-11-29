@@ -1,0 +1,609 @@
+%% DIBANGKITKAN dari prisma/schema.prisma oleh docs/alat/buat_logical_database.py. Jangan diubah manual.
+erDiagram
+  akun {
+    string kode_akun PK
+    string nama
+    string tipe
+    string saldo_normal
+    boolean aktif
+  }
+  aset {
+    string id_aset PK
+    string no_pembelian FK
+    int no_urut FK
+    string id_peralatan FK
+    string id_kategori FK
+    string nama
+    datetime tgl_perolehan
+    string bulan_mulai
+    int nilai_perolehan
+    int residu
+    int garansi_bulan
+    datetime garansi_sampai
+    int masa_manfaat_bulan
+    string dasar_n
+    int n
+    int d
+    int terakhir
+    boolean pengaman
+    string akun_aset FK
+    string akun_akumulasi FK
+    string akun_beban FK
+    string status
+    datetime tanggal_lepas
+  }
+  detail_jurnal {
+    string no_jurnal PK, FK
+    int no_urut PK
+    string kode_akun FK
+    int debit
+    int kredit
+  }
+  detail_opname {
+    string id_opname PK, FK
+    string id_perlengkapan PK, FK
+    int saldo_buku
+    int nilai_sisa
+  }
+  detail_pembelian {
+    string no_pembelian PK, FK
+    int no_urut PK
+    string id_peralatan FK
+    string id_perlengkapan FK
+    int qty
+    int harga
+    int residu
+    int garansi_bulan
+    int masa_manfaat_bulan
+    string dasar_n
+  }
+  detail_revisi_opname {
+    string no_revisi PK, FK
+    string id_perlengkapan PK, FK
+    int saldo_buku
+    int nilai_sisa_lama
+    int nilai_sisa
+  }
+  event {
+    string id_event PK
+    string nama
+    string klien
+    datetime tanggal_mulai
+    datetime tanggal_selesai
+    string status
+    string alasan_tolak
+    int dibuat_oleh FK
+    datetime dibuat_pada
+  }
+  golongan {
+    string id_golongan PK
+    string nama
+    boolean aktif
+  }
+  investasi_kas {
+    string no_investasi PK
+    datetime tanggal
+    int jumlah
+    string keterangan
+    string status
+    string alasan_tolak
+    string jurnal_no FK
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    int diputuskan_oleh FK
+    datetime diputuskan_pada
+  }
+  jabatan {
+    string id_jabatan PK
+    string nama
+    string akun_beban FK
+    string kelompok
+    string peran_event
+    string satuan_tarif
+    string jam_masuk
+    string jam_keluar
+    int hari_kerja
+    boolean aktif
+  }
+  jadwal_penyusutan {
+    string id_aset PK, FK
+    int periode_ke PK
+    string periode FK
+    int beban
+    int akumulasi
+    int nilai_buku
+    string jurnal_no FK
+  }
+  jurnal {
+    string no_jurnal PK
+    datetime tanggal
+    string periode FK
+    string jenis
+    string keterangan
+    string status
+    string alasan_tolak
+    string sumber_tipe
+    string sumber_id
+    string pembalik_dari FK
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    datetime diajukan_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+  }
+  karyawan {
+    string id_karyawan PK
+    string nama
+    string status_ptkp
+    string bank
+    string no_rek
+    string jenis
+    boolean aktif
+  }
+  kategori_aset {
+    string id_kategori PK
+    string nama
+    int masa_manfaat_bulan
+    int persen_residu
+    string akun_aset FK
+    string akun_akumulasi FK
+    string akun_beban FK
+    boolean aktif
+  }
+  kehadiran_event {
+    int id_kehadiran PK
+    int id_sesi FK
+    string id_karyawan FK
+    string jam_masuk
+    string jam_pulang
+    string catatan_progres
+    string penilaian
+    int menit_diakui
+    string catatan_nilai
+    int dinilai_oleh FK
+    datetime dinilai_pada
+    int dibuat_oleh FK
+    datetime dibuat_pada
+  }
+  laporan_fee {
+    string no_laporan PK
+    string id_event FK
+    string status
+    string catatan_kapten
+    int total_usulan
+    int total_fee
+    int total_pph
+    int total_dibayar
+    string alasan_tolak
+    string jurnal_no FK
+    int diajukan_oleh FK
+    datetime diajukan_pada
+    int diputuskan_oleh FK
+    datetime diputuskan_pada
+  }
+  log_aktivitas {
+    int id PK
+    datetime waktu
+    int pengguna_id FK
+    string aksi
+    string entitas
+    string entitas_id
+    string keterangan
+  }
+  opname {
+    string id_opname PK
+    string periode FK
+    int total_beban
+    string status
+    string alasan_tolak
+    string jurnal_no FK
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+  }
+  pelepasan {
+    string no_pelepasan PK
+    string id_aset FK
+    datetime tanggal
+    string alasan
+    int harga_jual
+    int nilai_perolehan
+    int akumulasi
+    int nilai_buku
+    int laba_rugi
+    string status
+    string alasan_tolak
+    string jurnal_no FK
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+  }
+  pembelian {
+    string no_pembelian PK
+    string jenis
+    datetime tanggal
+    string id_supplier FK
+    string cara_bayar
+    string sumber_investasi
+    datetime jatuh_tempo
+    string keterangan
+    int total
+    string status
+    string alasan_tolak
+    string jurnal_no FK
+    string jurnal_pembalik FK
+    string alasan_balik
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    datetime diubah_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+    int dibalik_oleh FK
+    datetime dibalik_pada
+  }
+  penggajian {
+    string no_penggajian PK
+    string periode FK
+    int jumlah_slip
+    int total_bruto
+    int total_pph
+    int total_thp
+    string status
+    string alasan_tolak
+    string jurnal_no FK
+    int dibuat_oleh FK
+    datetime dibuat_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+  }
+  pengguna {
+    int id PK
+    string nama_pengguna
+    string nama
+    string kata_sandi_hash
+    string peran
+    boolean aktif
+    datetime dibuat_pada
+    string id_karyawan FK
+  }
+  penghitung {
+    string kunci PK
+    int nilai
+  }
+  penugasan_event {
+    int id_penugasan PK
+    string id_event FK
+    string id_karyawan FK
+    string id_jabatan FK
+  }
+  penyesuaian_gaji {
+    int id_penyesuaian PK
+    string periode FK
+    string id_karyawan FK
+    string jenis
+    int nominal
+    string keterangan
+    int dibuat_oleh FK
+    datetime dibuat_pada
+  }
+  peralatan {
+    string id_peralatan PK
+    string nama
+    string satuan
+    string id_kategori FK
+    boolean aktif
+  }
+  periode {
+    string periode PK
+    int bulan
+    int tahun
+    string status
+    int dikunci_oleh FK
+    datetime dikunci_pada
+  }
+  perlengkapan {
+    string id_perlengkapan PK
+    string nama
+    string satuan
+    boolean aktif
+  }
+  presensi {
+    int id_presensi PK
+    string id_karyawan FK
+    datetime tanggal
+    string id_jabatan FK
+    string absensi
+    string jam_masuk
+    string jam_keluar
+    int terlambat
+    int dibuat_oleh FK
+    datetime dibuat_pada
+  }
+  profil_usaha {
+    int id PK
+    string nama
+    string keterangan
+  }
+  revisi_opname {
+    string no_revisi PK
+    string id_opname FK
+    int ke
+    int total_beban_lama
+    int total_beban
+    string alasan
+    string status
+    string alasan_tolak
+    string jurnal_lama
+    string jurnal_pembalik FK
+    string jurnal_baru FK
+    int diajukan_oleh FK
+    datetime diajukan_pada
+    int diputuskan_oleh FK
+    datetime diputuskan_pada
+  }
+  riwayat_periode {
+    int id PK
+    string periode FK
+    string aksi
+    int oleh FK
+    datetime waktu
+    string alasan
+  }
+  sesi {
+    int id PK
+    string token_hash
+    int pengguna_id FK
+    datetime kedaluwarsa
+    datetime dibuat_pada
+  }
+  sesi_event {
+    int id_sesi PK
+    string id_event FK
+    string nama
+    datetime tanggal
+    string jam_mulai
+    string jam_selesai
+  }
+  setting_gaji {
+    string id_setting PK
+    string id_karyawan FK
+    string id_jabatan FK
+    string id_golongan FK
+    boolean aktif
+    string berlaku_mulai FK
+    string jenis_perubahan
+    string alasan
+    string status
+    string alasan_tolak
+    int diajukan_oleh FK
+    datetime diajukan_pada
+    int diputuskan_oleh FK
+    datetime diputuskan_pada
+  }
+  setting_tunjangan {
+    string id_setting PK, FK
+    string id_tunjangan PK, FK
+  }
+  slip_fee {
+    string id_slip_fee PK
+    string no_laporan FK
+    string id_event FK
+    string id_karyawan FK
+    string id_jabatan FK
+    string akun_beban FK
+    string peran_event
+    string satuan_tarif
+    int tarif
+    string id_versi_tarif FK
+    int jumlah_sesi
+    int menit_tercatat
+    int menit_diakui
+    int jumlah_hari
+    int fee_usulan
+    int fee_akhir
+    string alasan_ubah
+    int dpp
+    int pph21
+    int dibayar
+    string periode_gaji FK
+  }
+  slip_gaji {
+    string id_slip PK
+    string periode FK
+    string id_karyawan FK
+    string id_jabatan FK
+    string id_golongan FK
+    string akun_beban FK
+    string status_ptkp
+    int hari_kerja
+    int jumlah_presensi
+    int hadir
+    int izin
+    int sakit
+    int cuti
+    int alpa
+    float jam_kerja
+    int terlambat_menit
+    int gaji_pokok
+    int tunj_jabatan
+    int tunj_keluarga
+    int tunj_lain
+    int potongan_absen
+    int gaji_tetap
+    int upah_event
+    int bonus
+    int potongan_lain
+    int bruto
+    int bruto_setahun
+    int biaya_jabatan
+    int neto_setahun
+    int ptkp
+    int pkp
+    int pph_setahun
+    int pph21
+    int thp
+    string status
+    string alasan_tolak
+    string no_penggajian FK
+    string id_setting FK
+    string id_versi_gaji_pokok FK
+    string id_versi_jabatan FK
+    int dibuat_oleh FK
+    datetime dihitung_pada
+    int disetujui_oleh FK
+    datetime disetujui_pada
+  }
+  slip_tunjangan {
+    string id_slip PK, FK
+    string id_tunjangan PK, FK
+    string nama
+    int nominal
+    string id_versi FK
+  }
+  supplier {
+    string id_supplier PK
+    string nama
+    string alamat
+    string telepon
+    string email
+    string npwp
+    boolean aktif
+  }
+  tunjangan {
+    string id_tunjangan PK
+    string nama
+    boolean aktif
+  }
+  versi_nominal {
+    string id_versi PK
+    string jenis
+    string id_golongan FK
+    string id_tunjangan FK
+    string id_jabatan FK
+    int nominal
+    int tunj_jabatan
+    int tunj_keluarga
+    string berlaku_mulai FK
+    string alasan
+    string status
+    string alasan_tolak
+    int diajukan_oleh FK
+    datetime diajukan_pada
+    int diputuskan_oleh FK
+    datetime diputuskan_pada
+  }
+  detail_pembelian ||--o{ aset : "no_pembelian, no_urut"
+  peralatan ||--o{ aset : "id_peralatan"
+  kategori_aset ||--o{ aset : "id_kategori"
+  akun ||--o{ aset : "akun_aset"
+  akun ||--o{ aset : "akun_akumulasi"
+  akun ||--o{ aset : "akun_beban"
+  jurnal ||--|{ detail_jurnal : "no_jurnal"
+  akun ||--o{ detail_jurnal : "kode_akun"
+  opname ||--|{ detail_opname : "id_opname"
+  perlengkapan ||--o{ detail_opname : "id_perlengkapan"
+  pembelian ||--|{ detail_pembelian : "no_pembelian"
+  peralatan |o--o{ detail_pembelian : "id_peralatan"
+  perlengkapan |o--o{ detail_pembelian : "id_perlengkapan"
+  revisi_opname ||--|{ detail_revisi_opname : "no_revisi"
+  perlengkapan ||--o{ detail_revisi_opname : "id_perlengkapan"
+  pengguna ||--o{ event : "dibuat_oleh"
+  jurnal |o--o| investasi_kas : "jurnal_no"
+  pengguna ||--o{ investasi_kas : "dibuat_oleh"
+  pengguna |o--o{ investasi_kas : "diputuskan_oleh"
+  akun ||--o{ jabatan : "akun_beban"
+  aset ||--o{ jadwal_penyusutan : "id_aset"
+  periode ||--o{ jadwal_penyusutan : "periode"
+  jurnal |o--o{ jadwal_penyusutan : "jurnal_no"
+  periode ||--o{ jurnal : "periode"
+  jurnal |o--o| jurnal : "pembalik_dari"
+  pengguna ||--o{ jurnal : "dibuat_oleh"
+  pengguna |o--o{ jurnal : "disetujui_oleh"
+  akun ||--o{ kategori_aset : "akun_aset"
+  akun ||--o{ kategori_aset : "akun_akumulasi"
+  akun ||--o{ kategori_aset : "akun_beban"
+  sesi_event ||--o{ kehadiran_event : "id_sesi"
+  karyawan ||--o{ kehadiran_event : "id_karyawan"
+  pengguna |o--o{ kehadiran_event : "dinilai_oleh"
+  pengguna ||--o{ kehadiran_event : "dibuat_oleh"
+  event ||--o{ laporan_fee : "id_event"
+  jurnal |o--o| laporan_fee : "jurnal_no"
+  pengguna ||--o{ laporan_fee : "diajukan_oleh"
+  pengguna |o--o{ laporan_fee : "diputuskan_oleh"
+  pengguna |o--o{ log_aktivitas : "pengguna_id"
+  periode ||--o| opname : "periode"
+  jurnal |o--o| opname : "jurnal_no"
+  pengguna ||--o{ opname : "dibuat_oleh"
+  pengguna |o--o{ opname : "disetujui_oleh"
+  aset ||--o{ pelepasan : "id_aset"
+  jurnal |o--o| pelepasan : "jurnal_no"
+  pengguna ||--o{ pelepasan : "dibuat_oleh"
+  pengguna |o--o{ pelepasan : "disetujui_oleh"
+  supplier |o--o{ pembelian : "id_supplier"
+  jurnal |o--o| pembelian : "jurnal_no"
+  jurnal |o--o| pembelian : "jurnal_pembalik"
+  pengguna ||--o{ pembelian : "dibuat_oleh"
+  pengguna |o--o{ pembelian : "disetujui_oleh"
+  pengguna |o--o{ pembelian : "dibalik_oleh"
+  periode ||--o{ penggajian : "periode"
+  jurnal |o--o| penggajian : "jurnal_no"
+  pengguna ||--o{ penggajian : "dibuat_oleh"
+  pengguna |o--o{ penggajian : "disetujui_oleh"
+  karyawan |o--o| pengguna : "id_karyawan"
+  event ||--o{ penugasan_event : "id_event"
+  karyawan ||--o{ penugasan_event : "id_karyawan"
+  jabatan ||--o{ penugasan_event : "id_jabatan"
+  periode ||--o{ penyesuaian_gaji : "periode"
+  karyawan ||--o{ penyesuaian_gaji : "id_karyawan"
+  pengguna ||--o{ penyesuaian_gaji : "dibuat_oleh"
+  kategori_aset ||--o{ peralatan : "id_kategori"
+  pengguna |o--o{ periode : "dikunci_oleh"
+  karyawan ||--o{ presensi : "id_karyawan"
+  jabatan ||--o{ presensi : "id_jabatan"
+  pengguna ||--o{ presensi : "dibuat_oleh"
+  opname ||--o{ revisi_opname : "id_opname"
+  jurnal |o--o| revisi_opname : "jurnal_pembalik"
+  jurnal |o--o| revisi_opname : "jurnal_baru"
+  pengguna ||--o{ revisi_opname : "diajukan_oleh"
+  pengguna |o--o{ revisi_opname : "diputuskan_oleh"
+  periode ||--o{ riwayat_periode : "periode"
+  pengguna ||--o{ riwayat_periode : "oleh"
+  pengguna ||--o{ sesi : "pengguna_id"
+  event ||--o{ sesi_event : "id_event"
+  karyawan ||--o{ setting_gaji : "id_karyawan"
+  jabatan ||--o{ setting_gaji : "id_jabatan"
+  golongan ||--o{ setting_gaji : "id_golongan"
+  periode ||--o{ setting_gaji : "berlaku_mulai"
+  pengguna |o--o{ setting_gaji : "diajukan_oleh"
+  pengguna |o--o{ setting_gaji : "diputuskan_oleh"
+  setting_gaji ||--o{ setting_tunjangan : "id_setting"
+  tunjangan ||--o{ setting_tunjangan : "id_tunjangan"
+  laporan_fee ||--o{ slip_fee : "no_laporan"
+  event ||--o{ slip_fee : "id_event"
+  karyawan ||--o{ slip_fee : "id_karyawan"
+  jabatan ||--o{ slip_fee : "id_jabatan"
+  akun ||--o{ slip_fee : "akun_beban"
+  versi_nominal |o--o{ slip_fee : "id_versi_tarif"
+  periode |o--o{ slip_fee : "periode_gaji"
+  periode ||--o{ slip_gaji : "periode"
+  karyawan ||--o{ slip_gaji : "id_karyawan"
+  jabatan ||--o{ slip_gaji : "id_jabatan"
+  golongan ||--o{ slip_gaji : "id_golongan"
+  akun ||--o{ slip_gaji : "akun_beban"
+  penggajian |o--o{ slip_gaji : "no_penggajian"
+  setting_gaji |o--o{ slip_gaji : "id_setting"
+  versi_nominal |o--o{ slip_gaji : "id_versi_gaji_pokok"
+  versi_nominal |o--o{ slip_gaji : "id_versi_jabatan"
+  pengguna ||--o{ slip_gaji : "dibuat_oleh"
+  pengguna |o--o{ slip_gaji : "disetujui_oleh"
+  slip_gaji ||--o{ slip_tunjangan : "id_slip"
+  tunjangan ||--o{ slip_tunjangan : "id_tunjangan"
+  versi_nominal |o--o{ slip_tunjangan : "id_versi"
+  golongan |o--o{ versi_nominal : "id_golongan"
+  tunjangan |o--o{ versi_nominal : "id_tunjangan"
+  jabatan |o--o{ versi_nominal : "id_jabatan"
+  periode ||--o{ versi_nominal : "berlaku_mulai"
+  pengguna |o--o{ versi_nominal : "diajukan_oleh"
+  pengguna |o--o{ versi_nominal : "diputuskan_oleh"
