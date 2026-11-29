@@ -114,6 +114,18 @@ export async function dataDashboard(periode: string) {
   for (const e of eventDitolak) tindakan.push({ judul: `Laporan event ${e.nama} ditolak Owner`, uraian: `${e.kode}: periksa data kehadiran bila perlu; kapten menilai ulang lalu mengirim lagi.`, href: `/fee-event/event?lihat=${e.kode}`, peran: ["HRD"] });
   for (const a of garansi) tindakan.push({ judul: `Garansi ${a.nama} habis ${dariDate(a.garansiSampai)}`, uraian: `${a.kode}: cek kondisi sebelum garansi berakhir.`, href: `/konversi/kartu-aset?aset=${a.kode}`, peran: ["ADMIN"] });
 
+  // Pekerjaan yang menunggu keputusan Owner per jenis (grafik dashboard Owner). Tautannya sama dengan "Perlu tindakan".
+  const antreOwner = [
+    { kunci: "jurnal", label: "Jurnal penyesuaian", jumlah: jurnalTunggu, href: "/pelaporan/jurnal-penyesuaian?status=DIAJUKAN" },
+    { kunci: "revisi", label: "Revisi nilai sisa", jumlah: revisiTunggu.length, href: revisiTunggu.length ? denganPeriode("/konversi/nilai-sisa", revisiTunggu[0].opname.periodeId) : "/konversi/nilai-sisa" },
+    { kunci: "setoran", label: "Setoran modal", jumlah: setoranTunggu._count, href: "/modal/investasi-kas" },
+    { kunci: "penggajian", label: "Gaji bulanan", jumlah: penggajianTunggu, href: denganPeriode("/sdm/gaji-bulanan", penggajianPertama?.periodeId ?? periode) },
+    { kunci: "fee", label: "Laporan fee event", jumlah: feeTunggu.length, href: feeTunggu.length === 1 ? `/fee-event/keputusan?lihat=${feeTunggu[0].no}` : "/fee-event/keputusan" },
+    { kunci: "setting", label: "Setting gaji", jumlah: settingTunggu.length, href: "/sdm/setting-gaji" },
+    { kunci: "nominal", label: "Nominal gaji atau tarif", jumlah: nominalTunggu.length, href: "/master/sdm?tab=struktur" },
+    { kunci: "pelepasan", label: "Pelepasan peralatan", jumlah: pelepasanTunggu, href: "/konversi/pelepasan" },
+  ];
+
   const dikembalikan = jurnalDikembalikan(
     terbaru.filter((j) => j.sumberTipe === "OPNAME").map((j) => ({ no: j.no, periode: j.periodeId, status: j.status })),
     new Set(opnameKembali.map((o) => o.periodeId)),
@@ -146,6 +158,7 @@ export async function dataDashboard(periode: string) {
     },
     statusPeriode: statusP ? ("TERKUNCI" as const) : ("TERBUKA" as const),
     tindakan,
+    antreOwner,
     terbaru: terbaruTampil,
   };
 }

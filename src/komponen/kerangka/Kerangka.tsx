@@ -11,7 +11,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ChevronDown, LogOut, Menu, PanelLeftClose, PanelLeftOpen, X } from "lucide-react";
 import Logo from "@/komponen/kerangka/Logo";
 import IkonMenu from "@/komponen/kerangka/IkonMenu";
-import { MENU, aktifDi, tampilUntuk } from "@/lib/menu";
+import { MENU, MENU_ATAS, aktifDi, tampilUntuk, type TautanMenu } from "@/lib/menu";
 import { LABEL_PERAN, type Peran } from "@/lib/peran";
 import { keluar } from "@/lib/aksi/auth";
 
@@ -73,10 +73,11 @@ export default function Kerangka({ pengguna, namaUsaha, keteranganUsaha, adaLogo
     if (pernahBuka.current) tombolBuka.current?.focus();
   }, [laci]);
 
+  const atas = MENU_ATAS.filter((t) => tampilUntuk(t, pengguna.peran));
   const menu = MENU.map((g) => ({ ...g, tautan: g.tautan.filter((t) => tampilUntuk(t, pengguna.peran)) })).filter((g) => g.tautan.length);
 
   const grupAktif = (kunci: string) => menu.find((g) => g.kunci === kunci)?.tautan.some((t) => aktifDi(t.href, pathname)) ?? false;
-  const terbuka = (kunci: string) => grupTerbuka[kunci] ?? (grupAktif(kunci) || kunci === "ringkasan");
+  const terbuka = (kunci: string) => grupTerbuka[kunci] ?? grupAktif(kunci);
   const balikGrup = (kunci: string) => {
     const baru = { ...grupTerbuka, [kunci]: !terbuka(kunci) };
     setGrupTerbuka(baru);
@@ -87,14 +88,41 @@ export default function Kerangka({ pengguna, namaUsaha, keteranganUsaha, adaLogo
     simpanLokal(KUNCI_MINI, !mini);
   };
 
+  const tautan = (t: TautanMenu, ciut: boolean) => {
+    const aktif = aktifDi(t.href, pathname);
+    const n = hitungan[t.href] ?? 0;
+    return (
+      <Link
+        key={t.href}
+        href={t.href}
+        title={ciut ? t.label : undefined}
+        aria-current={aktif ? "page" : undefined}
+        onClick={() => setLaci(false)}
+        className={`relative flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13px] transition-colors ${ciut ? "justify-center" : ""} ${
+          aktif ? "bg-aksen font-semibold text-white" : "text-merek-lembut hover:bg-merek-terang hover:text-white"
+        }`}
+      >
+        <IkonMenu nama={t.ikon} className="size-4 shrink-0" />
+        {!ciut && <span className="flex-1 truncate">{t.label}</span>}
+        {n > 0 && (
+          <span className={`rounded-full bg-amber-400 px-1.5 text-[10px] font-bold text-merek ${ciut ? "absolute top-0.5 right-0.5" : ""}`} aria-label={`${n} tertunda`}>
+            {n}
+          </span>
+        )}
+      </Link>
+    );
+  };
+
   const isiSidebar = (ciut: boolean) => (
     <nav aria-label="Menu utama" className="flex-1 space-y-1 overflow-y-auto px-2.5 py-3">
+      {/* Tautan teratas tanpa judul grup: Dashboard (dan Penilaian Crew untuk kapten). */}
+      <div className="space-y-0.5">{atas.map((t) => tautan(t, ciut))}</div>
       {menu.map((g) => {
         const buka = ciut || terbuka(g.kunci);
         const tertunda = g.tautan.reduce((s, t) => s + (hitungan[t.href] ?? 0), 0);
         return (
           <div key={g.kunci}>
-            {!ciut && g.kunci !== "ringkasan" && (
+            {!ciut && (
               <button
                 type="button"
                 onClick={() => balikGrup(g.kunci)}
@@ -108,30 +136,7 @@ export default function Kerangka({ pengguna, namaUsaha, keteranganUsaha, adaLogo
               </button>
             )}
             <div id={`grup-${g.kunci}`} hidden={!buka} className="space-y-0.5">
-              {g.tautan.map((t) => {
-                const aktif = aktifDi(t.href, pathname);
-                const n = hitungan[t.href] ?? 0;
-                return (
-                  <Link
-                    key={t.href}
-                    href={t.href}
-                    title={ciut ? t.label : undefined}
-                    aria-current={aktif ? "page" : undefined}
-                    onClick={() => setLaci(false)}
-                    className={`relative flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13px] transition-colors ${ciut ? "justify-center" : ""} ${
-                      aktif ? "bg-aksen font-semibold text-white" : "text-merek-lembut hover:bg-merek-terang hover:text-white"
-                    }`}
-                  >
-                    <IkonMenu nama={t.ikon} className="size-4 shrink-0" />
-                    {!ciut && <span className="flex-1 truncate">{t.label}</span>}
-                    {n > 0 && (
-                      <span className={`rounded-full bg-amber-400 px-1.5 text-[10px] font-bold text-merek ${ciut ? "absolute top-0.5 right-0.5" : ""}`} aria-label={`${n} tertunda`}>
-                        {n}
-                      </span>
-                    )}
-                  </Link>
-                );
-              })}
+              {g.tautan.map((t) => tautan(t, ciut))}
             </div>
           </div>
         );

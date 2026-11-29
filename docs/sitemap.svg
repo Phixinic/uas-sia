@@ -11,24 +11,23 @@
 <polyline points="540.00,30.00 540.00,54.00" fill="none" stroke="#555" stroke-width="0.9" stroke-linejoin="round"/>
 <polyline points="70.20,54.00 1013.73,54.00" fill="none" stroke="#555" stroke-width="0.9" stroke-linejoin="round"/>
 <polyline points="70.20,54.00 70.20,64.00" fill="none" stroke="#555" stroke-width="0.9" stroke-linejoin="round"/>
-<rect x="8.00" y="64.00" width="124.39" height="24.00" rx="3" fill="#EEEEEE" stroke="#555555" stroke-width="1.1"/>
-<text x="70.20" y="79.33" font-size="9.8" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Ringkasan</tspan></text>
-<polyline points="16.00,109.50 25.00,109.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
-<rect x="25.00" y="96.00" width="107.39" height="27.00" rx="3" fill="#FFFFFF" stroke="#555555" stroke-width="0.9"/>
-<text x="78.70" y="107.20" font-size="9.2" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Dashboard</tspan></text>
-<text x="78.70" y="117.40" font-size="7.0" fill="#666" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">/</tspan></text>
-<polyline points="16.00,144.50 25.00,144.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
-<rect x="25.00" y="131.00" width="107.39" height="27.00" rx="3" fill="#FFFFFF" stroke="#555555" stroke-width="0.9"/>
-<text x="78.70" y="142.20" font-size="9.2" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Penilaian Crew (Kapten)</tspan></text>
-<text x="78.70" y="152.40" font-size="7.0" fill="#666" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">/kapten</tspan></text>
-<polyline points="32.00,168.00 38.00,168.00" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
-<rect x="38.00" y="161.00" width="94.39" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
-<text x="85.20" y="170.92" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Nilai progres crew</tspan></text>
-<polyline points="32.00,184.50 38.00,184.50" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
-<rect x="38.00" y="177.50" width="94.39" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
-<text x="85.20" y="187.42" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Kirim laporan</tspan></text>
-<polyline points="32.00,158.00 32.00,184.50" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
-<polyline points="16.00,88.00 16.00,144.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
+<polyline points="70.20,64.00 16.00,64.00" fill="none" stroke="#555" stroke-width="0.9" stroke-linejoin="round"/>
+<polyline points="16.00,85.50 25.00,85.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="25.00" y="72.00" width="107.39" height="27.00" rx="3" fill="#FFFFFF" stroke="#555555" stroke-width="0.9"/>
+<text x="78.70" y="83.20" font-size="9.2" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Dashboard</tspan></text>
+<text x="78.70" y="93.40" font-size="7.0" fill="#666" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">/</tspan></text>
+<polyline points="16.00,120.50 25.00,120.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="25.00" y="107.00" width="107.39" height="27.00" rx="3" fill="#FFFFFF" stroke="#555555" stroke-width="0.9"/>
+<text x="78.70" y="118.20" font-size="9.2" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Penilaian Crew (Kapten)</tspan></text>
+<text x="78.70" y="128.40" font-size="7.0" fill="#666" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">/kapten</tspan></text>
+<polyline points="32.00,144.00 38.00,144.00" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="38.00" y="137.00" width="94.39" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
+<text x="85.20" y="146.92" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Nilai progres crew</tspan></text>
+<polyline points="32.00,160.50 38.00,160.50" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
+<rect x="38.00" y="153.50" width="94.39" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
+<text x="85.20" y="163.42" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Kirim laporan</tspan></text>
+<polyline points="32.00,134.00 32.00,160.50" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
+<polyline points="16.00,64.00 16.00,120.50" fill="none" stroke="#777" stroke-width="0.8" stroke-linejoin="round"/>
 <polyline points="212.57,54.00 212.57,64.00" fill="none" stroke="#555" stroke-width="0.9" stroke-linejoin="round"/>
 <rect x="139.39" y="64.00" width="146.36" height="24.00" rx="3" fill="#E6F2E4" stroke="#2E6B3A" stroke-width="1.1"/>
 <text x="212.57" y="79.33" font-size="9.8" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="bold" font-style="normal">Modal pemilik</tspan></text>

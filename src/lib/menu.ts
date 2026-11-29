@@ -1,5 +1,5 @@
 /*
- * Peta menu sidebar (aman untuk klien). Urutan grup mengikuti siklus.
+ * Peta menu sidebar (aman untuk klien): tautan teratas tanpa grup, lalu grup yang urutannya mengikuti siklus.
  * `peran` kosong = semua peran staf (Admin, HRD, Owner) boleh membuka halaman itu (aksi di dalamnya tetap dibatasi IZIN).
  * Kapten hanya melihat tautan yang menyebut KAPTEN secara eksplisit.
  */
@@ -13,16 +13,16 @@ export type IkonMenu =
 export type TautanMenu = { href: string; label: string; ikon: IkonMenu; peran?: readonly Peran[] };
 export type GrupMenu = { kunci: string; judul: string; tautan: TautanMenu[] };
 
+/**
+ * Tautan teratas di luar grup (tanpa judul, selalu tampil): Dashboard untuk semua peran, lalu Penilaian Crew, satu-satunya
+ * menu kerja kapten.
+ */
+export const MENU_ATAS: TautanMenu[] = [
+  { href: "/", label: "Dashboard", ikon: "dashboard", peran: ["ADMIN", "HRD", "OWNER", "KAPTEN"] },
+  { href: "/kapten", label: "Penilaian Crew", ikon: "penilaian", peran: ["KAPTEN"] },
+];
+
 export const MENU: GrupMenu[] = [
-  {
-    kunci: "ringkasan",
-    judul: "Ringkasan",
-    tautan: [
-      { href: "/", label: "Dashboard", ikon: "dashboard", peran: ["ADMIN", "HRD", "OWNER", "KAPTEN"] },
-      // Satu-satunya menu kerja kapten, ditaruh di grup ringkasan supaya selalu terbuka.
-      { href: "/kapten", label: "Penilaian Crew", ikon: "penilaian", peran: ["KAPTEN"] },
-    ],
-  },
   {
     // Modal pemilik ditaruh sebelum kedua siklus: kas yang dipakai siklus konversi dan SDM berasal dari setoran ini.
     kunci: "modal",

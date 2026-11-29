@@ -10,8 +10,8 @@ from svgkit import Svg, lebar_teks
 
 AKAR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 W, H = 1080.0, 440.0  # tujuh grup menu (Modal pemilik ditambah) butuh kanvas lebih lebar
-WARNA = {"ringkasan": "#EEEEEE", "modal": "#E6F2E4", "konversi": "#FDE7E4", "sdm": "#E3EFFA", "fee-event": "#ECE4F6", "pelaporan": "#FFF3C4", "pengaturan": "#E6F2E4"}
-GARIS = {"ringkasan": "#555555", "modal": "#2E6B3A", "konversi": "#8B1A1A", "sdm": "#1F5F99", "fee-event": "#5B3F8C", "pelaporan": "#8A6D00", "pengaturan": "#2E6B3A"}
+WARNA = {"atas": "#EEEEEE", "modal": "#E6F2E4", "konversi": "#FDE7E4", "sdm": "#E3EFFA", "fee-event": "#ECE4F6", "pelaporan": "#FFF3C4", "pengaturan": "#E6F2E4"}
+GARIS = {"atas": "#555555", "modal": "#2E6B3A", "konversi": "#8B1A1A", "sdm": "#1F5F99", "fee-event": "#5B3F8C", "pelaporan": "#8A6D00", "pengaturan": "#2E6B3A"}
 # Bagian di dalam halaman (tab, pilihan tahap, rincian) yang tidak tercatat di menu.ts. Tab master dibaca dari master.ts.
 BAGIAN = {
     # Keputusan Owner (setujui, tolak, kembalikan) juga tersedia di halaman sumbernya.
@@ -31,20 +31,24 @@ BAGIAN = {
 }
 
 
+def baca_tautan(bagian):
+    # penanda peran hanya untuk halaman yang dibatasi ke satu peran (Pengguna untuk Owner, Penilaian Crew untuk Kapten)
+    tanda = lambda p: {"OWNER": "Owner", "KAPTEN": "Kapten"}.get(p.replace('"', "").strip()) if p and "," not in p else None
+    # peran berupa daftar ["OWNER"] atau IZIN["kunci"] (Investasi Kas: Admin dan Owner)
+    return [(h, l, "Admin, Owner" if iz == "investasi-kas.lihat" else tanda(p))
+            for h, l, p, iz in re.findall(r'href:\s*"([^"]+)",\s*label:\s*"([^"]+)",\s*ikon:\s*"[^"]+"(?:,\s*peran:\s*(?:\[([^\]]*)\]|IZIN\["([\w.\-]+)"\]))?\s*\}', bagian)]
+
+
 def baca_menu():
+    """Kolom pertama = MENU_ATAS (tautan teratas tanpa judul grup), lalu satu kolom per grup MENU."""
     t = open(os.path.join(AKAR, "src", "lib", "menu.ts"), encoding="utf-8").read()
-    t = t[t.index("export const MENU"):]
+    atas = t[t.index("export const MENU_ATAS"):t.index("export const MENU:")]
+    grup = [("atas", None, baca_tautan(atas))]
+    t = t[t.index("export const MENU:"):]
     awal = [(m.start(), m.group(1), m.group(2)) for m in re.finditer(r'kunci:\s*"([\w-]+)",\s*judul:\s*"([^"]+)"', t)]
-    grup = []
     for i, (pos, kunci, judul) in enumerate(awal):
         potong = awal[i + 1][0] if i + 1 < len(awal) else len(t)
-        bagian = t[pos:potong]
-        # penanda peran hanya untuk halaman yang dibatasi ke satu peran (Pengguna untuk Owner, Penilaian Crew untuk Kapten)
-        tanda = lambda p: {"OWNER": "Owner", "KAPTEN": "Kapten"}.get(p.replace('"', "").strip()) if p and "," not in p else None
-        # peran berupa daftar ["OWNER"] atau IZIN["kunci"] (Investasi Kas: Admin dan Owner)
-        tautan = [(h, l, "Admin, Owner" if iz == "investasi-kas.lihat" else tanda(p))
-                  for h, l, p, iz in re.findall(r'href:\s*"([^"]+)",\s*label:\s*"([^"]+)",\s*ikon:\s*"[^"]+"(?:,\s*peran:\s*(?:\[([^\]]*)\]|IZIN\["([\w.\-]+)"\]))?\s*\}', bagian)]
-        grup.append((kunci, judul, tautan))
+        grup.append((kunci, judul, baca_tautan(t[pos:potong])))
     return grup
 
 
@@ -68,7 +72,7 @@ def kotak(svg, x, y, w, h, teks, ukuran, fill, stroke, tebal=False, putus=False,
 def main():
     grup = baca_menu()
     tab = baca_tab_master()
-    assert len(grup) == 7, [g[0] for g in grup]
+    assert len(grup) == 7, [g[0] for g in grup]  # tautan teratas + enam grup
     svg = Svg(W, H)
     UK, UK_H, UK_T, UK_HREF = 9.2, 9.8, 8.6, 7.0
     # akar
@@ -101,7 +105,7 @@ def main():
     # lebar kolom mengikuti isi terpanjang, sisa ruang dibagi rata
     perlu = []
     for kunci, judul, tautan in grup:
-        w = lebar_teks(judul, UK_H, "b") + 12
+        w = lebar_teks(judul, UK_H, "b") + 12 if judul else 0
         for href, label, peran in tautan:
             w = max(w, 17 + 6 + max(lebar_teks(nama_hal(label, peran), UK), lebar_teks(href, UK_HREF)))
             for sname in subs_dari(label):
@@ -118,11 +122,17 @@ def main():
         cx = x0 + lebar_kol / 2
         svg.garis([(cx, yb), (cx, yb + 10)], "#555", 0.9)
         hy = yb + 10
-        kotak(svg, x0, hy, lebar_kol, 24, judul, UK_H, WARNA[kunci], GARIS[kunci], True, sw=1.1)
+        if judul:
+            kotak(svg, x0, hy, lebar_kol, 24, judul, UK_H, WARNA[kunci], GARIS[kunci], True, sw=1.1)
+            kepala = 24
+        else:
+            # Tautan teratas tanpa grup: halamannya langsung bercabang dari garis utama.
+            svg.garis([(cx, hy), (x0 + 8, hy)], "#555", 0.9)
+            kepala = 0
         batang = x0 + 8
         ix = x0 + 17
         iw = lebar_kol - 17
-        y = hy + 24 + 8
+        y = hy + kepala + 8
         akhir = y
         for href, label, peran in tautan:
             nm = nama_hal(label, peran)
@@ -147,7 +157,7 @@ def main():
                 svg.garis([(tb, y), (tb, ty - 2.5 - 14 / 2)], "#999", 0.7)
                 y = ty + 1
             y += 8
-        svg.garis([(batang, hy + 24), (batang, akhir)], "#777", 0.8)
+        svg.garis([(batang, hy + kepala), (batang, akhir)], "#777", 0.8)
     # keterangan
     ly = H - 9
     svg.rect(10, ly - 9, 20, 11, "#FFFFFF", "#555", 0.9, 3); svg.teks(35, ly, "halaman (menu samping)", 8.0, "#333")
@@ -157,7 +167,7 @@ def main():
     svg.teks(x3, ly, "Admin, HRD, dan Owner membuka semua halaman kecuali Penilaian Crew. Investasi Kas hanya Admin dan Owner, Pengguna hanya Owner. Tombol aksi dibatasi per peran.", 8.0, "#333")
     d = os.path.join(AKAR, "docs")
     svg.simpan(os.path.join(d, "sitemap.svg"), os.path.join(d, "sitemap.png"))
-    print("sitemap:", sum(len(t[2]) for t in grup), "halaman di", n, "grup; kanvas", W, "x", H, "pt")
+    print("sitemap:", sum(len(t[2]) for t in grup), "halaman di", n - 1, "grup ditambah tautan teratas; kanvas", W, "x", H, "pt")
 
 
 if __name__ == "__main__":

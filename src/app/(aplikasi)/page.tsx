@@ -19,6 +19,8 @@ import Rupiah from "@/komponen/ui/Rupiah";
 import Lencana, { LencanaStatus } from "@/komponen/ui/Lencana";
 import DashboardKapten from "@/komponen/fee-event/DashboardKapten";
 import PeringatanPenyusutan from "@/komponen/konversi/penyusutan/PeringatanPenyusutan";
+import GrafikOwner from "@/komponen/dashboard/GrafikOwner";
+import { dataGrafikOwner } from "@/lib/data/pelaporan/grafik-owner";
 
 export const metadata: Metadata = { title: "Dashboard" };
 
@@ -75,7 +77,8 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const semua = await semuaPeriode();
   const dipilih = periodeDariCari(cari);
   const periode = dipilih && dipilih !== "semua" ? dipilih : periodeIni();
-  const d = await dataDashboard(periode);
+  // Grafik hanya untuk Owner; dashboard Admin dan HRD tidak berubah.
+  const [d, grafik] = await Promise.all([dataDashboard(periode), peran === "OWNER" ? dataGrafikOwner(periode) : null]);
   // Pekerjaan untuk peran yang sedang masuk ditaruh paling atas.
   const tindakan = [...d.tindakan].sort((a, b) => Number(b.peran.includes(pengguna.peran)) - Number(a.peran.includes(pengguna.peran)));
 
@@ -153,6 +156,8 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           </div>
         </Kartu>
       </div>
+
+      {grafik && <GrafikOwner data={grafik} antre={d.antreOwner} />}
 
       <Kartu rapat>
         <KepalaKartu judul="Jurnal terbaru" aksi={<Link href="/pelaporan/jurnal-umum" className="text-[13px] font-semibold text-aksen hover:underline">Lihat jurnal umum</Link>} />
