@@ -19,7 +19,7 @@ BAGIAN = {
     "Nilai Sisa Perlengkapan": ["Status dan keputusan", "Revisi dan riwayat versi"],
     # Penyusutan otomatis: jurnal langsung disetujui, tanpa ajukan atau tolak.
     "Proses Penyusutan": ["Pratinjau beban per aset", "Riwayat proses"],
-    "Setting Gaji": ["Pengajuan (HRD, Owner)", "Keputusan Owner", "Riwayat per karyawan"],
+    "Setting Gaji": ["Pengajuan (HRD)", "Keputusan Owner", "Riwayat per karyawan"],
     "Presensi": ["Rekap", "Harian"],
     # Hitung Gaji dan Distribusi digabung menjadi Gaji Bulanan.
     "Gaji Bulanan": ["Potongan dan bonus", "Ajukan dan keputusan", "Slip gaji", "Ringkasan per tahun"],

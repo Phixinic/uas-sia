@@ -94,7 +94,7 @@
 <text x="535.26" y="117.40" font-size="7.0" fill="#666" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">/sdm/setting-gaji</tspan></text>
 <polyline points="455.44,133.00 461.44,133.00" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
 <rect x="461.44" y="126.00" width="160.65" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
-<text x="541.76" y="135.92" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Pengajuan (HRD, Owner)</tspan></text>
+<text x="541.76" y="135.92" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Pengajuan (HRD)</tspan></text>
 <polyline points="455.44,149.50 461.44,149.50" fill="none" stroke="#999" stroke-width="0.7" stroke-linejoin="round"/>
 <rect x="461.44" y="142.50" width="160.65" height="14.00" rx="2.5" fill="#F7F7F7" stroke="#888" stroke-width="0.7" stroke-dasharray="3 2"/>
 <text x="541.76" y="152.42" font-size="8.6" fill="#111" text-anchor="middle" xml:space="preserve"><tspan font-weight="normal" font-style="normal">Keputusan Owner</tspan></text>
